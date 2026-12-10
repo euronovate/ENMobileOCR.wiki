@@ -26,7 +26,8 @@ The SDKs show ready-made camera screens: your app opens a screen and receives th
    | [[Android Quick Start|Android-Quick-Start]] | [[iOS Quick Start|iOS-Quick-Start]] |
 
 Prefer to start from working code? Open the sample app in the zip (`android/sample` or `ios/sample`), add your
-license and account, and run it on a device.
+license and account, and run it on a device. Using an AI coding assistant? See
+[[Build an App with AI|Build-an-App-with-AI]].
 
 ## How it works
 

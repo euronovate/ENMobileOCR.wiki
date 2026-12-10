@@ -6,6 +6,7 @@
 - [[Android Quick Start|Android-Quick-Start]]
 - [[iOS Quick Start|iOS-Quick-Start]]
 - [[Video Tutorials|Video-Tutorials]]
+- [[Build an App with AI|Build-an-App-with-AI]]
 
 **Features**
 - [[OCR: Documents, MRZ, Barcode|OCR-Documents-MRZ-Barcode]]
