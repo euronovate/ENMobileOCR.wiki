@@ -12,7 +12,8 @@
 - [[OCR: Documents, MRZ, Barcode|OCR-Documents-MRZ-Barcode]]
 - [[Liveness and Face Match|Liveness-and-Face-Match]]
 - [[Customization]]
-- [Integration guides](https://github.com/euronovate/ENMobileOCR/blob/main/docs/README.md)
+- [[Android Integration Guide|Android-Integration-Guide]]
+- [[iOS Integration Guide|iOS-Integration-Guide]]
 
 **Help**
 - [[Troubleshooting]]
