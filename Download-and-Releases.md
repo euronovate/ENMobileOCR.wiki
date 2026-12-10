@@ -9,7 +9,7 @@ platform and a checksum file.
 | `ENMobileOCR-<version>-ios.zip` | `ios/ENMobileOCR` and `ios/ENMobileSDK` (two local Swift packages with signed XCFrameworks), `ios/sample` |
 | `SHA256SUMS.txt` | SHA-256 of both zips |
 
-Both zips also contain `README.md`, `GUIDE.md` (integration guide), `CHANGELOG.md` and `tools/enmobile-doctor.sh`
+Both zips also contain `README.md`, `GUIDE.md` (integration guide, also online: [Android](https://github.com/euronovate/ENMobileOCR/blob/main/docs/android/GUIDE.md) · [iOS](https://github.com/euronovate/ENMobileOCR/blob/main/docs/ios/GUIDE.md)), `CHANGELOG.md` and `tools/enmobile-doctor.sh`
 ([[Doctor Tool|Doctor-Tool]]).
 
 ## No private repositories
