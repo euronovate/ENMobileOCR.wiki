@@ -20,4 +20,4 @@ check that your license is valid for 2.x.
 
 ## Need 1.x?
 
-If you still need a 1.x build, or a fix on it, write to [support@euronovate.com](mailto:support@euronovate.com).
+If you still need a 1.x build, or a fix on it, open a ticket on the [Euronovate Support Platform](https://support.euronovate.com/redmine).

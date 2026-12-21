@@ -16,7 +16,7 @@ The SDKs show ready-made camera screens: your app opens a screen and receives th
 1. **Download** the zip for your platform from the [Releases](https://github.com/euronovate/ENMobileOCR/releases).
    It contains everything: libraries, a sample app, an integration guide and a setup checker. No private
    repositories, no accounts to create. See [[Download and Releases|Download-and-Releases]].
-2. **Ask for a license and a service account** at [support@euronovate.com](mailto:support@euronovate.com). The SDKs
+2. **Ask for a license and a service account** at [info@euronovate.com](mailto:info@euronovate.com?subject=ENMobileOCR%20license%20request). The SDKs
    do not start without them. See [[Backend Credentials and License|Backend-Credentials-and-License]].
 3. **Follow the quick start** for your platform, about 20 minutes from an empty project to an MRZ read and a liveness
    check:

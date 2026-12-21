@@ -1,2 +1,2 @@
 © Euronovate SA · [Releases](https://github.com/euronovate/ENMobileOCR/releases) ·
-[support@euronovate.com](mailto:support@euronovate.com)
+[Euronovate Support Platform](https://support.euronovate.com/redmine)

@@ -2,7 +2,7 @@
 
 The SDKs need two things from Euronovate: a **license** (checked offline on the device) and a **service account**
 (used to log in to the OCR and Vision services). Request them at
-[support@euronovate.com](mailto:support@euronovate.com?subject=ENMobileOCR%20license%20request), telling us your app
+[info@euronovate.com](mailto:info@euronovate.com?subject=ENMobileOCR%20license%20request), telling us your app
 ids (Android `applicationId`, iOS bundle id) and whether you need OCR, Vision or both.
 
 ## What you receive and where it goes
