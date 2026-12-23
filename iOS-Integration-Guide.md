@@ -1,4 +1,4 @@
-> Online copy of `GUIDE.md` from the ENMobileOCR 2.1.0 release zips. Paths such as `sample/` refer to the unzipped package: [download it](https://github.com/euronovate/ENMobileOCR/releases/latest).
+> Online copy of `GUIDE.md` from the ENMobileOCR 2.1.1 release zips. Paths such as `sample/` refer to the unzipped package: [download it](https://github.com/euronovate/ENMobileOCR/releases/latest).
 
 # EN Mobile OCR/Vision SDK — integration guide
 
@@ -24,7 +24,7 @@ iOS 15 or later):
 | Package | Products | Contents |
 |---|---|---|
 | `ios/ENMobileOCR` | `ENMobileOCRSDK`, `ENMobileVisionSDK` | OCR, Vision, `ENMobileUtils`, Factory, Alamofire |
-| `ios/ENMobileSDK` | `ENMobileSDK` | Euronovate licensing core (ENMobileSDK 2.0.1) and the libraries it uses |
+| `ios/ENMobileSDK` | `ENMobileSDK` | Euronovate licensing core (ENMobileSDK 2.0.2) and the libraries it uses |
 
 No CocoaPods and no private repositories. `ios/sample` is a complete project that does the steps of this section.
 
@@ -36,7 +36,7 @@ No CocoaPods and no private repositories. `ios/sample` is a complete project tha
    video.
 
 **With ENMobileSDK (signature) in the same app**: keep a single `ENMobileSDK` folder next to `ENMobileOCR`, the one of
-the ENMobileSDK release (2.0.1 or later), which contains everything the OCR needs. The binaries are the same.
+the ENMobileSDK release (2.0.2 or later), which contains everything the OCR needs. The binaries are the same.
 
 **Do not add** Factory, Alamofire, ZIPFoundation, SwiftJWT or Reachability again from their public Swift packages or
 from CocoaPods: the Euronovate frameworks link the copies in the two packages, and a second copy makes the app crash at
@@ -334,10 +334,10 @@ SDK log zip, to a support request.
 
 | Package | Version |
 |---|---|
-| iOS `ENMobileOCRSDK` | 2.1.0 |
-| iOS `ENMobileVisionSDK` | 2.1.0 |
-| iOS `ENMobileUtils` (support library, required by both) | 2.0.1 |
-| iOS `ENMobileSDK` (Euronovate licensing, shared with ENMobileSDK) | 2.0.1 |
+| iOS `ENMobileOCRSDK` | 2.1.1 |
+| iOS `ENMobileVisionSDK` | 2.1.1 |
+| iOS `ENMobileUtils` (support library, required by both) | 2.0.2 |
+| iOS `ENMobileSDK` (Euronovate licensing, shared with ENMobileSDK) | 2.0.2 |
 
 Android and iOS share the version number of each release. On Android, OCR and Liveness ship in the same
 artifact; on iOS they are two separate frameworks with the same version. Before upgrading, read the

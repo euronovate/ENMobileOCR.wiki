@@ -1,4 +1,4 @@
-> Online copy of `GUIDE.md` from the ENMobileOCR 2.1.0 release zips. Paths such as `sample/` refer to the unzipped package: [download it](https://github.com/euronovate/ENMobileOCR/releases/latest).
+> Online copy of `GUIDE.md` from the ENMobileOCR 2.1.1 release zips. Paths such as `sample/` refer to the unzipped package: [download it](https://github.com/euronovate/ENMobileOCR/releases/latest).
 
 # EN Mobile OCR/Vision SDK — integration guide
 
@@ -44,7 +44,7 @@ dependencyResolutionManagement {
 ```groovy
 // app/build.gradle
 dependencies {
-    implementation "com.euronovate.mobile:ocr-vision:2.1.0"
+    implementation "com.euronovate.mobile:ocr-vision:2.1.1"
 }
 ```
 
@@ -394,8 +394,8 @@ SDK log zip, to a support request.
 
 | Package | Version |
 |---|---|
-| Android `com.euronovate.mobile:ocr-vision` (OCR + Liveness in one AAR) | 2.1.0 |
-| Android `com.euronovate.mobilesdk:core` (Euronovate licensing, shared with ENMobileSDK) | 2.0.1 |
+| Android `com.euronovate.mobile:ocr-vision` (OCR + Liveness in one AAR) | 2.1.1 |
+| Android `com.euronovate.mobilesdk:core` (Euronovate licensing, shared with ENMobileSDK) | 2.0.2 |
 
 Android and iOS share the version number of each release. On Android, OCR and Liveness ship in the same
 artifact; on iOS they are two separate frameworks with the same version. Before upgrading, read the
